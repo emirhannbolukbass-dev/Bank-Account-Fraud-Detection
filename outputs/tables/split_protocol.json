@@ -1,0 +1,78 @@
+{
+  "split_mode": "temporal",
+  "random_state": 42,
+  "train_size": 794989,
+  "train_pos": 8151,
+  "train_pos_rate": 0.010253,
+  "train_months": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "test_size": 205011,
+  "test_pos": 2878,
+  "test_pos_rate": 0.014038,
+  "test_months": [
+    6,
+    7
+  ],
+  "cv_folds": [
+    {
+      "fold": 1,
+      "train_size": 397039,
+      "train_pos": 3896,
+      "train_pos_rate": 0.009813,
+      "val_size": 150936,
+      "val_pos": 1392,
+      "val_pos_rate": 0.009222,
+      "train_months": [
+        0,
+        1,
+        2
+      ],
+      "val_months": [
+        3
+      ]
+    },
+    {
+      "fold": 2,
+      "train_size": 547975,
+      "train_pos": 5288,
+      "train_pos_rate": 0.00965,
+      "val_size": 127691,
+      "val_pos": 1452,
+      "val_pos_rate": 0.011371,
+      "train_months": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "val_months": [
+        4
+      ]
+    },
+    {
+      "fold": 3,
+      "train_size": 675666,
+      "train_pos": 6740,
+      "train_pos_rate": 0.009975,
+      "val_size": 119323,
+      "val_pos": 1411,
+      "val_pos_rate": 0.011825,
+      "train_months": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "val_months": [
+        5
+      ]
+    }
+  ]
+}
