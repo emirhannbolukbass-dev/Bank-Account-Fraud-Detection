@@ -1,0 +1,283 @@
+[
+  {
+    "model": "DummyClassifier (most_frequent)",
+    "feature_subset": "Tüm Öznitelikler (Ortak Ref.)",
+    "n_features": 59,
+    "fit_time_sec": 10.1,
+    "cv_mean_fit_time_sec": 6.89,
+    "fixed_val_threshold": 1.0,
+    "cv_val_pr_auc_mean": 0.01080623299748031,
+    "cv_val_pr_auc_std": 0.0011351257964765922,
+    "cv_train_pr_auc_mean": 0.009812685392418368,
+    "cv_train_pr_auc_std": 0.00013278993351397567,
+    "test_pr_auc": 0.014038271117159567,
+    "cv_val_tpr_at_5fpr_mean": 0.0,
+    "cv_val_tpr_at_5fpr_std": 0.0,
+    "cv_train_tpr_at_5fpr_mean": 0.0,
+    "cv_train_tpr_at_5fpr_std": 0.0,
+    "test_tpr_at_5fpr": 0.0,
+    "cv_val_roc_auc_mean": 0.5,
+    "cv_val_roc_auc_std": 0.0,
+    "cv_train_roc_auc_mean": 0.5,
+    "cv_train_roc_auc_std": 0.0,
+    "test_roc_auc": 0.5,
+    "cv_val_f1_macro_mean": 0.49728360197495064,
+    "cv_val_f1_macro_std": 0.00028677120454309753,
+    "cv_train_f1_macro_mean": 0.49753473097126744,
+    "cv_train_f1_macro_std": 3.35256544854213e-05,
+    "test_f1_macro": 0.4964656239561433,
+    "overfit_gap_pr_auc": -0.0009935476050619424,
+    "test_realized_fpr_at_val_thr": 0.0,
+    "test_realized_tpr_at_val_thr": 0.0,
+    "test_fpr_age_lt50": 0.0,
+    "test_fpr_age_ge50": 0.0,
+    "test_fpr_age_diff": 0.0,
+    "test_fpr_age_ratio": NaN,
+    "bootstrap_ci": {
+      "pr_auc": [
+        0.014,
+        0.014
+      ],
+      "tpr_at_5fpr": [
+        0.0,
+        0.0
+      ],
+      "roc_auc": [
+        0.5,
+        0.5
+      ],
+      "f1_macro": [
+        0.4965,
+        0.4965
+      ]
+    }
+  },
+  {
+    "model": "LogisticRegression",
+    "feature_subset": "Tüm Öznitelikler (Ortak Ref.)",
+    "n_features": 59,
+    "fit_time_sec": 12.77,
+    "cv_mean_fit_time_sec": 5.79,
+    "fixed_val_threshold": 0.043329461427804354,
+    "cv_val_pr_auc_mean": 0.14785985155028067,
+    "cv_val_pr_auc_std": 0.00860417210736558,
+    "cv_train_pr_auc_mean": 0.1283670853636915,
+    "cv_train_pr_auc_std": 0.0033059481388514455,
+    "test_pr_auc": 0.16724073347229254,
+    "cv_val_tpr_at_5fpr_mean": 0.5259815868730876,
+    "cv_val_tpr_at_5fpr_std": 0.013563353339698339,
+    "cv_train_tpr_at_5fpr_mean": 0.5029020331719561,
+    "cv_train_tpr_at_5fpr_std": 0.00930197064892516,
+    "test_tpr_at_5fpr": 0.5100764419735928,
+    "cv_val_roc_auc_mean": 0.8951487693871633,
+    "cv_val_roc_auc_std": 0.008898137195078506,
+    "cv_train_roc_auc_mean": 0.87770109835329,
+    "cv_train_roc_auc_std": 0.0052929863416580035,
+    "test_roc_auc": 0.883411500090245,
+    "cv_val_f1_macro_mean": 0.5717756657320088,
+    "cv_val_f1_macro_std": 0.005395320432851665,
+    "cv_train_f1_macro_mean": 0.562750868667006,
+    "cv_train_f1_macro_std": 0.0017718632339901912,
+    "test_f1_macro": 0.6001363171661727,
+    "overfit_gap_pr_auc": -0.019492766186589155,
+    "test_realized_fpr_at_val_thr": 0.037678162398025065,
+    "test_realized_tpr_at_val_thr": 0.45830437804030577,
+    "test_fpr_age_lt50": 0.026827208682968885,
+    "test_fpr_age_ge50": 0.09371759682830132,
+    "test_fpr_age_diff": 0.06689038814533244,
+    "test_fpr_age_ratio": 3.4933786043792714,
+    "bootstrap_ci": {
+      "pr_auc": [
+        0.1555,
+        0.181
+      ],
+      "tpr_at_5fpr": [
+        0.4906,
+        0.5292
+      ],
+      "roc_auc": [
+        0.8768,
+        0.889
+      ],
+      "f1_macro": [
+        0.5955,
+        0.6042
+      ]
+    },
+    "best_params": {
+      "C": 1.0,
+      "class_weight": null
+    }
+  },
+  {
+    "model": "DecisionTreeClassifier",
+    "feature_subset": "Tüm Öznitelikler (Ortak Ref.)",
+    "n_features": 59,
+    "fit_time_sec": 21.74,
+    "cv_mean_fit_time_sec": 14.59,
+    "fixed_val_threshold": 0.04807692307692308,
+    "cv_val_pr_auc_mean": 0.08864587335461123,
+    "cv_val_pr_auc_std": 0.012032798915130894,
+    "cv_train_pr_auc_mean": 0.08887252342256236,
+    "cv_train_pr_auc_std": 0.0038731418706424037,
+    "test_pr_auc": 0.11443291138886295,
+    "cv_val_tpr_at_5fpr_mean": 0.3853546509643422,
+    "cv_val_tpr_at_5fpr_std": 0.03599735860494049,
+    "cv_train_tpr_at_5fpr_mean": 0.4347410796779972,
+    "cv_train_tpr_at_5fpr_std": 0.008952632582343795,
+    "test_tpr_at_5fpr": 0.3776928422515636,
+    "cv_val_roc_auc_mean": 0.8460893275003317,
+    "cv_val_roc_auc_std": 0.00962561402433379,
+    "cv_train_roc_auc_mean": 0.8493824569232135,
+    "cv_train_roc_auc_std": 0.0034003179148324324,
+    "test_roc_auc": 0.8399789911545419,
+    "cv_val_f1_macro_mean": 0.561284189772762,
+    "cv_val_f1_macro_std": 0.008154807265135552,
+    "cv_train_f1_macro_mean": 0.5552670419498016,
+    "cv_train_f1_macro_std": 0.0017610632443592301,
+    "test_f1_macro": 0.5819379484862597,
+    "overfit_gap_pr_auc": 0.00022665006795112574,
+    "test_realized_fpr_at_val_thr": 0.03393310345168775,
+    "test_realized_tpr_at_val_thr": 0.3464211257817929,
+    "test_fpr_age_lt50": 0.02698074322528832,
+    "test_fpr_age_ge50": 0.06983836535529125,
+    "test_fpr_age_diff": 0.04285762213000294,
+    "test_fpr_age_ratio": 2.58845224433379,
+    "bootstrap_ci": {
+      "pr_auc": [
+        0.1057,
+        0.1246
+      ],
+      "tpr_at_5fpr": [
+        0.3617,
+        0.4159
+      ],
+      "roc_auc": [
+        0.8318,
+        0.8469
+      ],
+      "f1_macro": [
+        0.5772,
+        0.5866
+      ]
+    },
+    "best_params": {
+      "class_weight": null,
+      "max_depth": 8
+    }
+  },
+  {
+    "model": "RandomForestClassifier",
+    "feature_subset": "Tüm Öznitelikler (Ortak Ref.)",
+    "n_features": 59,
+    "fit_time_sec": 19.14,
+    "cv_mean_fit_time_sec": 11.86,
+    "fixed_val_threshold": 0.042533805866096404,
+    "cv_val_pr_auc_mean": 0.14872251718930016,
+    "cv_val_pr_auc_std": 0.008321686563420291,
+    "cv_train_pr_auc_mean": 0.1563749600230405,
+    "cv_train_pr_auc_std": 0.0012773190999751194,
+    "test_pr_auc": 0.1665877609365107,
+    "cv_val_tpr_at_5fpr_mean": 0.5167863800936567,
+    "cv_val_tpr_at_5fpr_std": 0.015285726765313744,
+    "cv_train_tpr_at_5fpr_mean": 0.5493197840649046,
+    "cv_train_tpr_at_5fpr_std": 0.008566678620534427,
+    "test_tpr_at_5fpr": 0.5107713690062543,
+    "cv_val_roc_auc_mean": 0.8884240593942222,
+    "cv_val_roc_auc_std": 0.009926220760810681,
+    "cv_train_roc_auc_mean": 0.9094663206233621,
+    "cv_train_roc_auc_std": 0.0029248671211030536,
+    "test_roc_auc": 0.8779087518756314,
+    "cv_val_f1_macro_mean": 0.5703699513468918,
+    "cv_val_f1_macro_std": 0.005352280232406075,
+    "cv_train_f1_macro_mean": 0.569367544509053,
+    "cv_train_f1_macro_std": 0.0019344239435688947,
+    "test_f1_macro": 0.5916962689845976,
+    "overfit_gap_pr_auc": 0.007652442833740336,
+    "test_realized_fpr_at_val_thr": 0.04392652362553368,
+    "test_realized_tpr_at_val_thr": 0.47810979847116053,
+    "test_fpr_age_lt50": 0.030287641059860756,
+    "test_fpr_age_ge50": 0.11436413540713632,
+    "test_fpr_age_diff": 0.08407649434727556,
+    "test_fpr_age_ratio": 3.775934057759931,
+    "bootstrap_ci": {
+      "pr_auc": [
+        0.1549,
+        0.1801
+      ],
+      "tpr_at_5fpr": [
+        0.491,
+        0.5299
+      ],
+      "roc_auc": [
+        0.8709,
+        0.8838
+      ],
+      "f1_macro": [
+        0.5874,
+        0.5956
+      ]
+    },
+    "best_params": {
+      "class_weight": null,
+      "max_depth": 14
+    }
+  },
+  {
+    "model": "HistGradientBoostingClassifier",
+    "feature_subset": "Tüm Öznitelikler (Ortak Ref.)",
+    "n_features": 59,
+    "fit_time_sec": 25.61,
+    "cv_mean_fit_time_sec": 15.78,
+    "fixed_val_threshold": 0.042329654188460374,
+    "cv_val_pr_auc_mean": 0.17360821850402094,
+    "cv_val_pr_auc_std": 0.014917260344243543,
+    "cv_train_pr_auc_mean": 0.21577985159674393,
+    "cv_train_pr_auc_std": 0.009135503946365458,
+    "test_pr_auc": 0.19232587307433746,
+    "cv_val_tpr_at_5fpr_mean": 0.5557566039390998,
+    "cv_val_tpr_at_5fpr_std": 0.013630274909470328,
+    "cv_train_tpr_at_5fpr_mean": 0.6091886846326902,
+    "cv_train_tpr_at_5fpr_std": 0.0019388216832261324,
+    "test_tpr_at_5fpr": 0.5406532314107019,
+    "cv_val_roc_auc_mean": 0.905257913708371,
+    "cv_val_roc_auc_std": 0.007568248162301132,
+    "cv_train_roc_auc_mean": 0.914300029120296,
+    "cv_train_roc_auc_std": 0.00024121895430386604,
+    "test_roc_auc": 0.8927661129220176,
+    "cv_val_f1_macro_mean": 0.5762840768100993,
+    "cv_val_f1_macro_std": 0.006277904225716996,
+    "cv_train_f1_macro_mean": 0.5777535738497317,
+    "cv_train_f1_macro_std": 0.0008045663172761914,
+    "test_f1_macro": 0.5960375518444224,
+    "overfit_gap_pr_auc": 0.04217163309272298,
+    "test_realized_fpr_at_val_thr": 0.047429167924089584,
+    "test_realized_tpr_at_val_thr": 0.5343988881167477,
+    "test_fpr_age_lt50": 0.03537199648051587,
+    "test_fpr_age_ge50": 0.10969807868252517,
+    "test_fpr_age_diff": 0.07432608220200929,
+    "test_fpr_age_ratio": 3.101269071508324,
+    "bootstrap_ci": {
+      "pr_auc": [
+        0.1793,
+        0.2072
+      ],
+      "tpr_at_5fpr": [
+        0.5205,
+        0.5591
+      ],
+      "roc_auc": [
+        0.8864,
+        0.898
+      ],
+      "f1_macro": [
+        0.592,
+        0.5998
+      ]
+    },
+    "best_params": {
+      "l2_regularization": 10.0,
+      "max_leaf_nodes": 31
+    }
+  }
+]

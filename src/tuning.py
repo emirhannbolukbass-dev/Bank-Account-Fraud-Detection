@@ -21,7 +21,7 @@ PR_AUC_SCORER = make_scorer(average_precision_score, response_method=("predict_p
 
 def tune_pipeline(
     pipeline: Any,
-    param_grid: Dict[str, List[Any]],
+    param_grid: Dict[str, List[Any]] | List[Dict[str, List[Any]]],
     X_train: pd.DataFrame,
     y_train: pd.Series,
     cv_splits: List[Tuple[np.ndarray, np.ndarray]],

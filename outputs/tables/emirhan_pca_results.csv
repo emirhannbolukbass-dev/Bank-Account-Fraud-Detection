@@ -1,0 +1,6 @@
+﻿Model,Öznitelik Alt Kümesi,PR-AUC (ÇD ort ± ss),TPR@%5 FPR (ÇD ort ± ss),ROC-AUC (ÇD ort ± ss),F1-Makro (ÇD ort ± ss),Eğitim PR-AUC (ÇD),Test PR-AUC,Test TPR@%5 FPR,Test ROC-AUC,Test F1-Makro,Eğitim Süresi (sn)
+DummyClassifier (most_frequent),PCA (%95 Varyans) (30),0.0108 ± 0.0011,0.0000 ± 0.0000,0.5000 ± 0.0000,0.4973 ± 0.0003,0.0098,0.014,0.0,0.5,0.4965,12.29
+LogisticRegression,PCA (%95 Varyans) (30),0.1297 ± 0.0053,0.4819 ± 0.0132,0.8788 ± 0.0123,0.5650 ± 0.0046,0.1100,0.1485,0.4642,0.8629,0.5888,7.81
+DecisionTreeClassifier,PCA (%95 Varyans) (30),0.0684 ± 0.0050,0.3494 ± 0.0197,0.8071 ± 0.0120,0.5460 ± 0.0039,0.0792,0.082,0.3416,0.7921,0.5508,43.81
+RandomForestClassifier,PCA (%95 Varyans) (30),0.1141 ± 0.0073,0.4571 ± 0.0115,0.8621 ± 0.0115,0.5612 ± 0.0052,0.1433,0.1327,0.4347,0.8491,0.5644,30.48
+HistGradientBoostingClassifier,PCA (%95 Varyans) (30),0.1318 ± 0.0076,0.4902 ± 0.0129,0.8788 ± 0.0125,0.5663 ± 0.0055,0.1891,0.1492,0.4673,0.8661,0.5808,17.33

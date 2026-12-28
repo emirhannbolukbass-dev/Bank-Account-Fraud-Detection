@@ -126,6 +126,7 @@ def build_model_pipeline(
     scale_numeric: bool = True,
     feature_selector: Optional[BaseEstimator] = None,
     add_engineered_features: bool = True,
+    memory: Any = None,
 ) -> Pipeline:
     """Assemble full Pipeline: common preprocessing -> optional selector -> estimator."""
     steps = [
@@ -140,7 +141,7 @@ def build_model_pipeline(
     if feature_selector is not None:
         steps.append(("selector", feature_selector))
     steps.append(("model", estimator))
-    return Pipeline(steps)
+    return Pipeline(steps, memory=memory)
 
 
 def get_preprocessed_feature_names(fitted_pipeline: Pipeline) -> list[str]:
