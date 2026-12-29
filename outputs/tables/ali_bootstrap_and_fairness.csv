@@ -1,0 +1,5 @@
+﻿Alt Küme,Model,Test PR-AUC (%95 GA),Test TPR@%5 FPR (%95 GA),Sabit Eşik Test FPR,Sabit Eşik Test TPR,FPR (Yaş <50),FPR (Yaş ≥50),FPR Oranı (≥50 / <50)
+Gömülü: ExtraTrees (median),LogisticRegression,"0.1599 [0.1485, 0.1733]","0.5000 [0.4788, 0.5174]",%3.41,%41.90,%2.42,%8.51,3.52
+Gömülü: ExtraTrees (median),DecisionTreeClassifier,"0.1143 [0.1055, 0.1243]","0.4055 [0.3853, 0.4229]",%3.89,%37.35,%2.81,%9.45,3.36
+Gömülü: ExtraTrees (median),RandomForestClassifier,"0.1656 [0.1538, 0.1790]","0.5066 [0.4854, 0.5247]",%4.59,%48.85,%3.25,%11.53,3.54
+Gömülü: ExtraTrees (median),HistGradientBoostingClassifier,"0.1787 [0.1666, 0.1926]","0.5271 [0.5076, 0.5466]",%4.71,%51.46,%3.48,%11.06,3.18
