@@ -1,0 +1,5 @@
+﻿Alt Küme,Model,Test PR-AUC (%95 GA),Test TPR@%5 FPR (%95 GA),Sabit Eşik Test FPR,Sabit Eşik Test TPR,FPR (Yaş <50),FPR (Yaş ≥50),FPR Oranı (≥50 / <50)
+Filtre: ANOVA F (k=25),LogisticRegression,"0.1592 [0.1479, 0.1727]","0.5007 [0.4802, 0.5195]",%3.97,%44.72,%2.86,%9.68,3.39
+Filtre: ANOVA F (k=25),DecisionTreeClassifier,"0.1105 [0.1028, 0.1190]","0.4388 [0.4145, 0.4559]",%3.78,%38.12,%3.00,%7.81,2.6
+Filtre: ANOVA F (k=25),RandomForestClassifier,"0.1627 [0.1510, 0.1760]","0.5035 [0.4840, 0.5229]",%4.19,%46.32,%2.94,%10.64,3.61
+Filtre: ANOVA F (k=25),HistGradientBoostingClassifier,"0.1775 [0.1654, 0.1918]","0.5306 [0.5090, 0.5490]",%3.99,%48.12,%2.85,%9.86,3.46
