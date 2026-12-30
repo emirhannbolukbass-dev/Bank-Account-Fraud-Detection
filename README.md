@@ -8,6 +8,11 @@
 
 **Araştırma Sorusu:** Yeni banka hesabı açılış başvurularından hangileri sahtekârlık girişimidir? Aşırı dengesiz (~%1,1 pozitif sınıf) ve zamansal kayma içeren veride, yanlış alarm oranı %5 ile sınırlıyken (TPR@%5 FPR) dolandırıcılık girişimleri ne kadar ayırt edilebilir?
 
+**Teslim Bağlantıları:**
+- **Final Proje Raporu (PDF):** `EmirhanBolukbas_23040301102_DevTeam58_FET445_ProjectReport.pdf`
+- **Sunum Videosu (YouTube):** https://www.youtube.com/watch?v=619ekXIgjKQ
+- **GitHub Deposu:** https://github.com/emirhannbolukbass-dev/Bank-Account-Fraud-Detection
+
 ---
 
 ## 1. Veri Seti ve İndirme Talimatı
@@ -42,21 +47,23 @@ pip install -r requirements.txt
 ## 3. Proje Yapısı
 
 ```text
-├── data/                                                  # Base.csv buraya konur (GitHub'a yüklenmez)
-├── src/                                                   # Ortak veri, ön işleme ve değerlendirme modülleri
-│   ├── config.py                                          # Sabitler, tohum değeri (RANDOM_STATE=42), sütun tanımları
-│   ├── data_utils.py                                      # Veri yükleme, ortak zamansal/katmanlı bölme ve ÇD
-│   ├── preprocess.py                                      # Sızıntısız scikit-learn ön işleme Pipeline'ı
-│   ├── evaluation.py                                      # 4 ortak metrik, eşik sabitleme, bootstrap GA, yaş yanlılığı
-│   ├── tuning.py                                          # Eğitim verisi üzerinde GridSearchCV / RandomizedSearchCV
-│   ├── eda_report.py                                      # Veri sözlüğü ve eğitim kümesi EDA grafikleri
-│   └── team_summary.py                                    # 3 üye + ortak referans ekip karşılaştırma tablosu ve grafiği
+├── data/                                                            # Base.csv buraya konur (GitHub'a yüklenmez)
+├── src/                                                             # Ortak veri, ön işleme ve değerlendirme modülleri
+│   ├── config.py                                                    # Sabitler, tohum değeri (RANDOM_STATE=42), sütun tanımları
+│   ├── data_utils.py                                                # Veri yükleme, ortak zamansal/katmanlı bölme ve ÇD
+│   ├── preprocess.py                                                # Sızıntısız scikit-learn ön işleme Pipeline'ı
+│   ├── evaluation.py                                                # 4 ortak metrik, eşik sabitleme, bootstrap GA, yaş yanlılığı
+│   ├── tuning.py                                                    # Eğitim verisi üzerinde GridSearchCV / RandomizedSearchCV
+│   ├── eda_report.py                                                # Veri sözlüğü ve eğitim kümesi EDA grafikleri
+│   └── team_summary.py                                              # 3 üye + ortak referans ekip karşılaştırma tablosu ve grafiği
 ├── outputs/
-│   ├── figures/                                           # EDA ve model değerlendirme grafikleri (300 DPI)
-│   └── tables/                                            # Veri sözlüğü, bireysel ve ekip karşılaştırma tabloları
-├── EmirhanBolukbas_23040301102_DevTeam58_FET445_1.ipynb   # Ortak referans (Tüm Özn.) + PCA (%95 Varyans) + hata/adalet
-├── MehmetEmirAvci_22040301048_DevTeam58_FET445_1.ipynb    # Filtre yöntemi (ANOVA F, k=25)
-├── AliSahin_23040301065_DevTeam58_FET445_1.ipynb          # Gömülü yöntem (ExtraTrees, median -> 30 öznitelik)
+│   ├── figures/                                                     # EDA ve model değerlendirme grafikleri (300 DPI)
+│   └── tables/                                                      # Veri sözlüğü, bireysel ve ekip karşılaştırma tabloları
+├── EmirhanBolukbas_23040301102_DevTeam58_FET445_1.ipynb             # Ortak referans (Tüm Özn.) + PCA (%95 Varyans) + hata/adalet
+├── MehmetEmirAvci_22040301048_DevTeam58_FET445_1.ipynb              # Filtre yöntemi (ANOVA F, k=25)
+├── AliSahin_23040301065_DevTeam58_FET445_1.ipynb                    # Gömülü yöntem (ExtraTrees, median -> 30 öznitelik)
+├── EmirhanBolukbas_23040301102_DevTeam58_FET445_ProjectReport.pdf   # Final proje raporu (PDF)
+├── DevTeam58_FET445_ProjectOutline - .pdf                           # 10. hafta proje önerisi
 ├── requirements.txt
 └── README.md
 ```
