@@ -11,6 +11,7 @@
 **Teslim Bağlantıları:**
 - **Final Proje Raporu (PDF):** `EmirhanBolukbas_23040301102_DevTeam58_FET445_ProjectReport.pdf`
 - **Sunum Videosu (YouTube):** https://www.youtube.com/watch?v=619ekXIgjKQ
+- **Sunum Videosu (MP4):** `EmirhanBolukbas_23040301102_DevTeam58_FET445_Presentation.mp4`
 - **GitHub Deposu:** https://github.com/emirhannbolukbass-dev/Bank-Account-Fraud-Detection
 
 ---
@@ -63,6 +64,7 @@ pip install -r requirements.txt
 ├── MehmetEmirAvci_22040301048_DevTeam58_FET445_1.ipynb              # Filtre yöntemi (ANOVA F, k=25)
 ├── AliSahin_23040301065_DevTeam58_FET445_1.ipynb                    # Gömülü yöntem (ExtraTrees, median -> 30 öznitelik)
 ├── EmirhanBolukbas_23040301102_DevTeam58_FET445_ProjectReport.pdf   # Final proje raporu (PDF)
+├── EmirhanBolukbas_23040301102_DevTeam58_FET445_Presentation.mp4    # Sunum videosu (MP4, <100 MB)
 ├── DevTeam58_FET445_ProjectOutline - .pdf                           # 10. hafta proje önerisi
 ├── requirements.txt
 └── README.md
